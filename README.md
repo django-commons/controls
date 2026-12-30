@@ -50,13 +50,6 @@ This repository contains all the information for administrators to manage Django
 6. Create a pull-request to `main` branch. This will trigger OpenTofu to plan the changes in the organization to be
    executed. Review the changes and make sure they align with the request.
 7. Merge the pull request. This will trigger OpenTofu to apply the changes in the organization.
-8. Comment on the issue, thanking the person for joining and reminding them that it helps the organization's reach if
-   they set their membership visibility as public.
-
-   > Thank you <NAME> for joining! You'll get an invite email from GitHub. You'll have one
-   > week to accept that. If you don't mind, after accepting, can you set your
-   > [organization membership as public](https://github.com/orgs/django-commons/people)?
-   > This helps Django Commons grow.
 
 ## Repository Team Change Playbook
 
